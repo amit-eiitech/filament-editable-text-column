@@ -1,5 +1,7 @@
 # Filament Editable Text Column
 
+![Filament Editable Text Column by Eii Tech Solutions](docs/images/filament-editable-text-column-banner.png)
+
 An editable `TextColumn` for Filament tables that lets users click a cell (with an inline edit icon) to update its value in a modal. Supports plain text input, selectable options, and `->badge()` mode with `BackedEnum` auto-detection.
 
 ## Requirements
